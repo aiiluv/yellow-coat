@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://y8gb4xm6q305"]
 
-[ext_resource type="Texture2D" uid="uid://c2456q3lytobl" path="res://assets/bg/Gray.png" id="1_62mth"]
-[ext_resource type="Texture2D" uid="uid://b5kwecg5fmavs" path="res://assets/btn/01.png" id="2_2w7vj"]
-[ext_resource type="Texture2D" uid="uid://rkx6o32488cy" path="res://assets/btn/02.png" id="3_62mth"]
-[ext_resource type="Texture2D" uid="uid://dqssdjd53q3d8" path="res://assets/btn/03.png" id="4_tyo7j"]
+[ext_resource type="Texture2D" uid="uid://dsmx3l0a3u33b" path="res://assets/label/levels.png" id="1_xs7fh"]
+[ext_resource type="Texture2D" uid="uid://b5kwecg5fmavs" path="res://assets/btn-levels/01.png" id="2_2w7vj"]
+[ext_resource type="Texture2D" uid="uid://rkx6o32488cy" path="res://assets/btn-levels/02.png" id="3_62mth"]
+[ext_resource type="Script" uid="uid://rgxufld7ufc7" path="res://scripts/lvl_1.gd" id="3_xkj3u"]
+[ext_resource type="Texture2D" uid="uid://dqssdjd53q3d8" path="res://assets/btn-levels/03.png" id="4_tyo7j"]
+[ext_resource type="Script" uid="uid://bjtr4fqwc644d" path="res://scripts/lvl_2.gd" id="5_0l1h3"]
+[ext_resource type="Script" uid="uid://dycpolfkp1aaj" path="res://scripts/lvl_3.gd" id="7_xs7fh"]
+[ext_resource type="Texture2D" uid="uid://b2euj4hdonjcr" path="res://assets/game_elements/grass.png" id="8_q1xlj"]
 
 [node name="levels" type="Control" unique_id=239286177]
 layout_mode = 3
@@ -13,7 +17,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=763345093]
+[node name="TextureRect" type="ColorRect" parent="." unique_id=674273583]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -21,24 +25,35 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_62mth")
-stretch_mode = 1
+color = Color(0.8980392, 0.972549, 1, 1)
 
-[node name="Label" type="Label" parent="." unique_id=74810429]
+[node name="TextureRect2" type="ColorRect" parent="." unique_id=1266646109]
+texture_filter = 1
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -135.0
-offset_top = 87.0
-offset_right = 135.0
-offset_bottom = 197.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 425.0
 grow_horizontal = 2
-theme_override_colors/font_color = Color(0.49537498, 0.33851215, 0.5544082, 1)
-theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
-theme_override_constants/outline_size = 50
-theme_override_font_sizes/font_size = 80
-text = "LEVELS"
+grow_vertical = 2
+color = Color(0.8117647, 0.7647059, 0.7176471, 1)
+
+[node name="TextureRect3" type="ColorRect" parent="." unique_id=596588050]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 425.0
+offset_bottom = -194.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.3647059, 0.3882353, 0.3882353, 1)
+
+[node name="Label" type="Sprite2D" parent="." unique_id=100620869]
+position = Vector2(576, 105)
+scale = Vector2(0.088799596, 0.088799596)
+texture = ExtResource("1_xs7fh")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1537906951]
 layout_mode = 1
@@ -61,15 +76,32 @@ texture_filter = 1
 layout_mode = 2
 icon = ExtResource("2_2w7vj")
 flat = true
+script = ExtResource("3_xkj3u")
 
 [node name="lvl2" type="Button" parent="HBoxContainer" unique_id=169280419]
 texture_filter = 1
 layout_mode = 2
 icon = ExtResource("3_62mth")
 flat = true
+script = ExtResource("5_0l1h3")
 
 [node name="lvl3" type="Button" parent="HBoxContainer" unique_id=2082063752]
 texture_filter = 1
 layout_mode = 2
 icon = ExtResource("4_tyo7j")
 flat = true
+script = ExtResource("7_xs7fh")
+
+[node name="Grass" type="Sprite2D" parent="." unique_id=202278201]
+position = Vector2(1031, 447)
+scale = Vector2(0.09703939, 0.09703938)
+texture = ExtResource("8_q1xlj")
+
+[node name="Grass2" type="Sprite2D" parent="." unique_id=139234259]
+position = Vector2(86, 544)
+scale = Vector2(0.09703939, 0.09703938)
+texture = ExtResource("8_q1xlj")
+
+[connection signal="pressed" from="HBoxContainer/lvl1" to="HBoxContainer/lvl1" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/lvl2" to="HBoxContainer/lvl2" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/lvl3" to="HBoxContainer/lvl3" method="_on_pressed"]

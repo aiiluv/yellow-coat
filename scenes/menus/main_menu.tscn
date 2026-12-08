@@ -2,8 +2,8 @@
 
 [ext_resource type="StyleBox" uid="uid://jvk5ucoaj4mw" path="res://styles/btn-style.tres" id="1_2o76q"]
 [ext_resource type="StyleBox" uid="uid://cvp281eutkdl4" path="res://styles/normal-btn.tres" id="1_6bivr"]
-[ext_resource type="Texture2D" uid="uid://b2euj4hdonjcr" path="res://assets/grass.png" id="2_2o76q"]
-[ext_resource type="Texture2D" uid="uid://c54iet55qjcl2" path="res://assets/Yellow coat title.png" id="2_ovrgc"]
+[ext_resource type="Texture2D" uid="uid://b2euj4hdonjcr" path="res://assets/game_elements/grass.png" id="2_2o76q"]
+[ext_resource type="Texture2D" uid="uid://c54iet55qjcl2" path="res://assets/label/Yellow coat title.png" id="2_ovrgc"]
 [ext_resource type="Script" uid="uid://cqxebennsosik" path="res://scripts/start.gd" id="3_imvie"]
 [ext_resource type="Script" uid="uid://dle4j2j7fknfr" path="res://scripts/level.gd" id="4_ng0o5"]
 

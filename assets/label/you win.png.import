@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqssdjd53q3d8"
-path="res://.godot/imported/03.png-4de47a1ca2b4c1ebfd7f2992257abe49.ctex"
+uid="uid://e3l0mbn1nnvx"
+path="res://.godot/imported/you win.png-a8d60ec96a0a357b97b47f6f881e2146.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/btn/03.png"
-dest_files=["res://.godot/imported/03.png-4de47a1ca2b4c1ebfd7f2992257abe49.ctex"]
+source_file="res://assets/label/you win.png"
+dest_files=["res://.godot/imported/you win.png-a8d60ec96a0a357b97b47f6f881e2146.ctex"]
 
 [params]
 
