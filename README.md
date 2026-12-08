@@ -7,6 +7,7 @@ Yellow Coat is a small platformer project made with Godot. Control your characte
 
 ## Controls
 WAS or left, right, up arrows to move
+ESC to pause
 
 ## Features
 - 3 levels
