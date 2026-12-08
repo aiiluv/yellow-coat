@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://b0xc71kwvbd6v" path="res://scenes/game_objects/thropy.tscn" id="5_wb0vq"]
 [ext_resource type="Script" uid="uid://bagwelgvpj2sx" path="res://scripts/fall_area.gd" id="6_ah4rv"]
 [ext_resource type="PackedScene" uid="uid://bnemij35k5u3" path="res://scenes/game_objects/collectable.tscn" id="7_522sc"]
+[ext_resource type="Texture2D" uid="uid://cxdbv5jwlqgdg" path="res://assets/game_elements/star.png" id="8_7eb4w"]
 [ext_resource type="PackedScene" uid="uid://d38hlpc2xtvw4" path="res://scenes/game_objects/enemy.tscn" id="8_a82vw"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
@@ -284,6 +285,34 @@ theme_override_font_sizes/font_size = 30
 text = "Point = 0"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="hearts" type="Panel" parent="UI" unique_id=1208830894]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -132.0
+offset_top = 62.0
+offset_right = -21.0
+offset_bottom = 102.0
+grow_horizontal = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UI/hearts" unique_id=1665248586]
+layout_mode = 0
+offset_right = 6311.0
+offset_bottom = 4000.0005
+scale = Vector2(0.017, 0.01)
+
+[node name="heart" type="TextureRect" parent="UI/hearts/HBoxContainer" unique_id=1532202668]
+layout_mode = 2
+texture = ExtResource("8_7eb4w")
+
+[node name="heart2" type="TextureRect" parent="UI/hearts/HBoxContainer" unique_id=1148910168]
+layout_mode = 2
+texture = ExtResource("8_7eb4w")
+
+[node name="heart3" type="TextureRect" parent="UI/hearts/HBoxContainer" unique_id=205785325]
+layout_mode = 2
+texture = ExtResource("8_7eb4w")
 
 [node name="enemy" parent="." unique_id=1139446352 instance=ExtResource("8_a82vw")]
 position = Vector2(950, 517)
