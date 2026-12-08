@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b0xc71kwvbd6v"]
+
+[ext_resource type="Texture2D" uid="uid://c8pyc1s3dkio3" path="res://assets/game_elements/End (Idle).png" id="1_t4yh3"]
+[ext_resource type="Script" uid="uid://dj6if0ll26k4e" path="res://scripts/thropy.gd" id="1_uhd0o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_upgor"]
+size = Vector2(61, 83)
+
+[node name="thropy" type="Area2D" unique_id=301973810]
+script = ExtResource("1_uhd0o")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1851718698]
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("1_t4yh3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=918948474]
+position = Vector2(0.5, 21.5)
+shape = SubResource("RectangleShape2D_upgor")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

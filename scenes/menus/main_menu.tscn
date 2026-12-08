@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dxgnp35xcoo8"]
+
+[ext_resource type="StyleBox" uid="uid://jvk5ucoaj4mw" path="res://styles/btn-style.tres" id="1_2o76q"]
+[ext_resource type="StyleBox" uid="uid://cvp281eutkdl4" path="res://styles/normal-btn.tres" id="1_6bivr"]
+[ext_resource type="Texture2D" uid="uid://b2euj4hdonjcr" path="res://assets/grass.png" id="2_2o76q"]
+[ext_resource type="Texture2D" uid="uid://c54iet55qjcl2" path="res://assets/Yellow coat title.png" id="2_ovrgc"]
+[ext_resource type="Script" uid="uid://cqxebennsosik" path="res://scripts/start.gd" id="3_imvie"]
+[ext_resource type="Script" uid="uid://dle4j2j7fknfr" path="res://scripts/level.gd" id="4_ng0o5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2o76q"]
+bg_color = Color(0.7764706, 0.54901963, 0.22745098, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+shadow_color = Color(0.18431373, 0.18431373, 0.18431373, 0.6)
+shadow_size = 5
+shadow_offset = Vector2(0, 10)
+
+[node name="Main_menu" type="Node" unique_id=1059810902]
+
+[node name="TextureRect" type="ColorRect" parent="." unique_id=1737460424]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8980392, 0.972549, 1, 1)
+
+[node name="TextureRect2" type="ColorRect" parent="." unique_id=1806095683]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 469.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8117647, 0.7647059, 0.7176471, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=480320033]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -277.0
+offset_top = -63.0
+offset_right = 281.0
+offset_bottom = 209.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 27
+alignment = 1
+
+[node name="start" type="Button" parent="VBoxContainer" unique_id=948138007]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.21950063, 0.2195012, 0.21950075, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = ExtResource("1_6bivr")
+theme_override_styles/pressed = ExtResource("1_2o76q")
+theme_override_styles/pressed_mirrored = ExtResource("1_6bivr")
+theme_override_styles/hover = ExtResource("1_6bivr")
+text = "START GAME"
+script = ExtResource("3_imvie")
+
+[node name="level" type="Button" parent="VBoxContainer" unique_id=1306392432]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.21950063, 0.2195012, 0.21950075, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = ExtResource("1_6bivr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_2o76q")
+theme_override_styles/pressed_mirrored = ExtResource("1_6bivr")
+theme_override_styles/hover = ExtResource("1_6bivr")
+text = "LEVELS"
+script = ExtResource("4_ng0o5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1238237043]
+position = Vector2(577, 172)
+scale = Vector2(0.109199695, 0.109199695)
+texture = ExtResource("2_ovrgc")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=541209124]
+position = Vector2(101, 435)
+scale = Vector2(0.12828952, 0.12828952)
+texture = ExtResource("2_2o76q")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=838846229]
+position = Vector2(1028, 486)
+scale = Vector2(0.12828952, 0.12828952)
+texture = ExtResource("2_2o76q")
+
+[connection signal="pressed" from="VBoxContainer/start" to="VBoxContainer/start" method="_on_pressed"]
+[connection signal="pressed" from="VBoxContainer/level" to="VBoxContainer/level" method="_on_pressed"]
