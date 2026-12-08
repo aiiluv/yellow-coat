@@ -1,5 +1,10 @@
 [gd_scene format=3 uid="uid://batkm3caf5pxi"]
 
+[ext_resource type="Texture2D" uid="uid://e3l0mbn1nnvx" path="res://assets/label/you win.png" id="1_48x2n"]
+[ext_resource type="StyleBox" uid="uid://cvp281eutkdl4" path="res://styles/normal-btn.tres" id="2_fmd01"]
+[ext_resource type="StyleBox" uid="uid://jvk5ucoaj4mw" path="res://styles/btn-style.tres" id="3_chqtn"]
+[ext_resource type="Script" uid="uid://dfky0af6yh6uf" path="res://scripts/go_to_levels.gd" id="4_chqtn"]
+
 [node name="NextLevel" type="Control" unique_id=347994421]
 layout_mode = 3
 anchors_preset = 15
@@ -17,3 +22,23 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.8980392, 0.972549, 1, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer" unique_id=1579573787]
+position = Vector2(569, 208)
+scale = Vector2(0.14603283, 0.14603283)
+texture = ExtResource("1_48x2n")
+
+[node name="go to levels" type="Button" parent="CanvasLayer" unique_id=1752529670]
+offset_left = 278.0
+offset_top = 388.0
+offset_right = 874.0
+offset_bottom = 498.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 80
+theme_override_styles/normal = ExtResource("2_fmd01")
+theme_override_styles/pressed = ExtResource("2_fmd01")
+theme_override_styles/hover = ExtResource("3_chqtn")
+text = "Go to levels"
+script = ExtResource("4_chqtn")
+
+[connection signal="pressed" from="CanvasLayer/go to levels" to="CanvasLayer/go to levels" method="_on_pressed"]
